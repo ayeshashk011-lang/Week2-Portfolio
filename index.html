@@ -1,0 +1,373 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Ayesha Shaikh's personal portfolio showcasing her skills, education and projects.">
+    <meta name="author" content="Ayesha Shaikh">
+    <meta name="theme-color" content="#7567e8">
+
+    <title>My Portfolio | Web Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">My<span>Portfolio.</span></a>
+
+            <input type="checkbox" id="menu-toggle" aria-controls="primary-navigation">
+
+            <label for="menu-toggle" class="menu-icon"
+                aria-label="Toggle navigation menu">☰</label>
+
+            <ul class="nav-links" id="primary-navigation">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact" class="nav-button">Contact Me</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <!-- Home Section -->
+        <section id="home" class="hero section">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+
+                    <h1>
+                        Hello, I'm <span>Ayesha Shaikh</span>
+                    </h1>
+
+                    <h2>Aspiring Web Developer & Technology Enthusiast</h2>
+
+                    <p class="hero-description">
+                        I am passionate about technology, programming and
+                        creating creative digital experiences. I enjoy
+                        learning new skills and turning ideas into reality.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            Explore My Work
+                        </a>
+
+                        <a href="#contact" class="btn btn-outline">
+                            Contact Me
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-card">
+                    <div class="profile-circle">
+                        <img src="images/profile.jpg"
+                             alt="Profile photograph"
+                             onerror="this.style.display='none';
+                             this.nextElementSibling.style.display='grid';">
+
+                        <span class="profile-placeholder">AS</span>
+                    </div>
+
+                    <h3>Ayesha Shaikh</h3>
+                    <p>Student | Future Developer</p>
+
+                    <div class="profile-tags">
+                        <span>Creative</span>
+                        <span>Curious</span>
+                        <span>Dedicated</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">GET TO KNOW ME</p>
+                    <h2>About <span>Me</span></h2>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-number">01</div>
+
+                    <div>
+                        <h3>Who Am I?</h3>
+
+                        <p>
+                            I am a student with a strong interest in
+                            information technology and web development.
+                            I enjoy exploring new technologies, solving
+                            problems and developing projects that improve
+                            my technical knowledge.
+                        </p>
+
+                        <p>
+                            My goal is to continuously improve my
+                            programming skills and gain practical
+                            experience by working on real-world projects.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">WHAT I KNOW</p>
+                    <h2>My Technical <span>Skills</span></h2>
+                    <p>Technologies and tools I am learning and working with.</p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <div class="skill-icon">🌐</div>
+                        <h3>HTML</h3>
+                        <p>Creating structured and semantic web pages.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">🎨</div>
+                        <h3>CSS</h3>
+                        <p>Designing attractive and responsive websites.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">🐍</div>
+                        <h3>Python</h3>
+                        <p>Learning programming and problem solving.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">💻</div>
+                        <h3>Java</h3>
+                        <p>Understanding object-oriented programming.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">MY RECENT WORK</p>
+                    <h2>Featured <span>Projects</span></h2>
+                </div>
+
+                <div class="projects-grid">
+
+                    <article class="project-card">
+                        <div class="project-top project-one">
+                            <span>01</span>
+                            <span class="project-symbol">🌍</span>
+                        </div>
+
+                        <div class="project-content">
+                            <p class="project-category">WEB DEVELOPMENT</p>
+                            <h3>Personal Portfolio</h3>
+
+                            <p>
+                                A personal website created using HTML
+                                and CSS to showcase my introduction,
+                                technical skills and projects.
+                            </p>
+
+                            <div class="tech-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-top project-two">
+                            <span>02</span>
+                            <span class="project-symbol">♻️</span>
+                        </div>
+
+                        <div class="project-content">
+                            <p class="project-category">ENVIRONMENT</p>
+                            <h3>Eco-Friendly Website</h3>
+
+                            <p>
+                                A concept for promoting environmental
+                                awareness and encouraging sustainable
+                                everyday habits.
+                            </p>
+
+                            <div class="tech-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>Python</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-top project-three">
+                            <span>03</span>
+                            <span class="project-symbol">🔐</span>
+                        </div>
+
+                        <div class="project-content">
+                            <p class="project-category">CYBERSECURITY</p>
+                            <h3>Cybersecurity Awareness</h3>
+
+                            <p>
+                                An academic survey project focused on
+                                understanding cybersecurity awareness
+                                and online safety practices.
+                            </p>
+
+                            <div class="tech-tags">
+                                <span>Research</span>
+                                <span>Survey</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section skills-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">MY LEARNING JOURNEY</p>
+                    <h2>Education & <span>Learning</span></h2>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-icon">🎓</div>
+
+                    <div>
+                        <h3>Bachelor of Science in Information Technology</h3>
+                        <p>St. John College of Humanities and Science</p>
+                        <span>Year: 2024 – Present</span>
+                    </div>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-icon">📚</div>
+
+                    <div>
+                        <h3>Higher Secondary Education</h3>
+                        <p>St. John Junior College of Palghar </p>
+                        <span>Year: 2022 – 2024</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">LET'S CONNECT</p>
+                    <h2>Contact <span>Me</span></h2>
+                    <p>Have a question or opportunity? Feel free to connect.</p>
+                </div>
+
+                <div class="contact-card">
+
+                    <div class="contact-info">
+                        <h3>Get In Touch</h3>
+
+                        <p>
+                            I am always interested in learning,
+                            collaborating and exploring new opportunities.
+                        </p>
+
+                        <div class="contact-detail">
+                            <span>✉️</span>
+                            <p>ayeshashk.011@gmail.com</p>
+                        </div>
+
+                        <div class="contact-detail">
+                            <span>📍</span>
+                            <p>India</p>
+                        </div>
+
+                        <div class="contact-detail">
+                            <span>💼</span>
+                            <p>Student & Aspiring Developer</p>
+                        </div>
+                    </div>
+
+                    <form class="contact-form"
+                          action="mailto:ayeshashk.011@gmail.com"
+                          method="post"
+                          enctype="text/plain">
+
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name"
+                               placeholder="Enter your name" required>
+
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email"
+                               placeholder="Enter your email" required>
+
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5"
+                                  placeholder="Write your message..."
+                                  required></textarea>
+
+                        <button type="submit" class="btn btn-primary">
+                            Send Message →
+                        </button>
+
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo">My<span>Portfolio.</span></a>
+
+            <p>Designed and developed with HTML & CSS.</p>
+
+            <p>© 2026 Ayesha Shaikh. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
